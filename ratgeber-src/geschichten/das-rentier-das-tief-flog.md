@@ -16,14 +16,13 @@ ratgeberLink2: /ratgeber/weihnachtsgeschichten-fuer-kinder-kurz.html
 ratgeberText2: "Drei kurze Weihnachtsgeschichten mit Vorlesezeit"
 ratgeberLink3: /ratgeber/adventsgeschichten-fuer-kinder.html
 ratgeberText3: "Eine Geschichte für jeden Adventssonntag"
-youtube: 2QW1PVM_SkQ
-youtubeDate: 2026-11-03
-youtubeDauer: 27:32
-youtubeStart: 6:41
-youtubeText: "Die Geschichte gibt es auch vorgelesen. Das Video springt direkt an die richtige Stelle unserer zwölf Weihnachtsgeschichten."
-youtubeName: "Weihnachtsgeschichten zum Einschlafen: 12 Gute-Nacht-Geschichten für Kinder ab 3"
 sammlungSatz: "Alle zwölf stehen auf einer Seite bei den [Weihnachtsgeschichten für Kinder](/geschichten/weihnachtsgeschichten-fuer-kinder.html)."
 verwandt: der-pinguin-der-zu-besuch-kam, die-maus-im-lebkuchenhaus, ein-plaetzchen-fuer-den-mond
+youtube: oGNaudHJ1T4
+youtubeDate: 2026-11-26
+youtubeDauer: 2:48
+youtubeText: "Opa Hinnerk liest dir die Geschichte vor, oben im Leuchtturm am Traummeer. Alle zwölf Weihnachtsgeschichten am Stück gibt es [hier als 27-Minuten-Video](https://youtu.be/2QW1PVM_SkQ)."
+youtubeName: "Weihnachtsgeschichte zum Einschlafen für Kinder ab 3: Das Rentier, das tief flog"
 ---
 
 Alle Rentiere flogen hoch. Über die Dächer, über die Kirchtürme, über die Wolken.
